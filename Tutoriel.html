@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="icon" href="nico.png" />
+        <style>
+            .bouton {
+                background-color: green;
+                color: white;
+                padding: 10px;
+                border-radius: 5px;
+                display: inline;
+            }
+
+            #bouton-1 {
+                background-color: red;
+            }
+
+            #bouton-2 {
+                font-weight: bold;
+            }
+        </style>
+        <script>
+            alert("bienvenue");
+        </script>
+    </head>
+<body>
+    <header>
+        <h1>Comment coder</h1>
+        <nav>
+            <ul>
+                <li><a href="a.html">La balise d'ancrage a</a></li>
+                <li><a href="div.html">La balise div</a></li>
+                <li><a href="form.html">La balise du formulaire</a></li>
+                <li><a href="headings.html">Les balises des titres</a></li>
+                <li><a href="img.html">La balise d'image</a></li>  
+                <li><a href="input.html">La balise d'input</a></li>   
+                <li><a href="listes.html">Les balises ul, ol et li</a></li>
+                <li><a href="p.html">La balise pour les paragraphes</a></li> 
+                <li><a href="span.html">La balise pour sélectionner du texte</a></li>          
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Article de blog</h2>
+            <article>
+                <h3>Super article</h3>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatum perferendis maxime commodi. Harum saepe cupiditate ut illo blanditiis sunt totam assumenda labore ex accusantium quod dolore, maiores fugiat eos deserunt.
+                </p>
+                <p>
+                    <strong>
+                        L'introduction de mon article resumé
+                    </strong>
+                </p>
+            </article>
+        </section>
+        <section>
+            <h2>Tableaux</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Prénom</th>
+                        <th>Age</th>
+                        <th>Moyenne</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Alice</td>
+                        <td>24</td>
+                        <td>13/20</td>
+                    </tr>
+                    <tr>
+                        <td>David</td>
+                        <td>25</td>
+                        <td>10/20</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>2</td>
+                        <td>24.5</td>
+                        <td>11.5/20</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <section>
+            <h2>Input texte</h2>
+            <input type="text" />
+            <br/><br/>
+            <textarea rows="5" cols="50" placeholder="mon super textarea"></textarea>
+        </section>
+        <section>
+            <h2>Autres</h2>
+            <code>print("bonjour")</code>
+        </section>
+        <section>
+            <h2>Boutons</h2>
+            <div class="bouton" id="bouton-1">Bouton 1</div>
+            <div class="bouton" id="bouton-2">Bouton 2</div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <h5>Reseaux sociaux</h5>
+            <ol>
+                <li><a href="commentcoder.com">Site d'apprentissage</a></li>
+            </ol>
+        </div>
+        <span>Comment coder 2024</span>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
